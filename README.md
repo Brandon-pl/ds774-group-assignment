@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Synthetic Data Generation & Data Ethics (CRISP-DM)
 
 Demonstrating how a technically legal data monetisation practice 
@@ -66,3 +67,6 @@ References.txt
 ## References
 
 See References.txt
+=======
+# ds774-group-assignment
+>>>>>>> d27d65105b5a5dc2d6292ea7bac0dc39e2aa7e6b
