@@ -1,0 +1,15 @@
+REFERENCES
+
+[1] N. Antonio, A. de Almeida, and L. Nunes, "Hotel booking demand datasets," Data in Brief, vol. 22, pp. 41–49, 2019.
+
+[2] N. Bostrom and E. Yudkowsky, "The ethics of artificial intelligence," in Artificial Intelligence Safety and Security, R. V. Yampolskiy, Ed. Boca Raton, FL: Chapman and Hall/CRC, 2018.
+
+[3] Deloitte, "Data monetisation: the next frontier," Deloitte, 2024. [Online]. Available: https://www.deloitte.com/content/dam/assetszone2/ch/en/docs/services/financial-advisory/2024/ch-deloitte-datamonetisation-the-next-frontier.pdf [Accessed: 15 Mar. 2026].
+
+[4] Infosys, "Synthetic data generation - what, where and how?," Infosys, 2025. [Online]. Available: https://www.infosys.com/services/data-ai-topaz/insights/synthetic-datageneration.pdf [Accessed: 15 Mar. 2026].
+
+[5] J. Jordon, L. Szpruch, F. Houssiau, M. Bottarelli, G. Cherubin, C. Maple, S. N. Cohen, and A. Weller, "Synthetic data — what, why and how?" arXiv preprint arXiv:2205.03257, 2022.
+
+[6] F. Martinez-Plumed, L. Contreras-Ochando, C. Ferri, J. Hernandez-Orallo, M. Kull, N. Lachiche, M. J. Ramirez-Quintana, and P. Flach, "CRISP-DM twenty years later: From data mining processes to data science trajectories," IEEE Transactions on Knowledge and Data Engineering, vol. 33, pp. 3048–3061, 2019.
+
+[7] S. Vallor and W. J. Rewark, "An introduction to data ethics," Markkula Center for Applied Ethics, Santa Clara, CA, 2018.
